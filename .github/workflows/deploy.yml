@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       # Node, pnpm and wasm-pack at the versions in mise.toml
-      - uses: jdx/mise-action@v5.2.8
+      - uses: jdx/mise-action@v5.6.2
 
       # Rust at the version in rust-toolchain.toml (with the wasm target)
       - name: Install Rust
@@ -59,7 +59,7 @@ jobs:
       - name: Test (TypeScript)
         run: pnpm test:web
 
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: dist
 
